@@ -8,12 +8,12 @@ post-install:
   - install yt-dlp /app/bin
 sources:
   - type: archive
-    url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz
-    sha256: cab73de8438ec1e56bd7bc50d7924e56cce46a75927cd58c5ea9ca8ad0676e4f
+    url: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.13.232732/yt-dlp.tar.gz
+    sha256: 6c2fd1e0b7ca6aef69dbed21e6f9fc7aeaf4ef0b4bb415eca67aee6234243241 
     x-checker-data:
       is-important: true
       type: github
-      repo: yt-dlp/yt-dlp
+      repo: yt-dlp/yt-dlp-nightly-builds
       asset-name: yt-dlp.tar.gz
 modules:
   - name: yt-dlp-ejs
